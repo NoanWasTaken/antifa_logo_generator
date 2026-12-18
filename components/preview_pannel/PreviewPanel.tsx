@@ -596,10 +596,22 @@ export default function PreviewPanel({ settings }: PreviewPanelProps) {
             </Menu.Portal>
           </Menu.Root>
         </div>
+
         <button className="btn-secondary" onClick={handleCopy}>
           {copied ? "Copied!" : "Copy code"}
         </button>
       </div>
+      <p className="mt-3 text-center text-sm text-red">
+        This tool is free,{" "}
+        <a
+          href="https://ko-fi.com/Z8Z31XR0GH"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline underline-offset-2 hover:text-red-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+        >
+          1€ is 1 month of hosting covered &lt;3
+        </a>
+      </p>
     </div>
   );
 }
